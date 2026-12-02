@@ -1,0 +1,246 @@
+{
+ "titik": [
+  {
+   "nama": "Satu kanal Float32",
+   "fmt": "fp32",
+   "kernel": "pengganti",
+   "t": 168.78333333333333,
+   "e": 76.17333333333333,
+   "p": 451.3083835291794
+  },
+  {
+   "nama": "Satu kanal 16x8",
+   "fmt": "16x8",
+   "kernel": "pengganti",
+   "t": 555.354,
+   "e": 244.43766666666667,
+   "p": 440.1474855077422
+  },
+  {
+   "nama": "Satu kanal INT8",
+   "fmt": "int8",
+   "kernel": "pengganti",
+   "t": 209.03233333333333,
+   "e": 92.65833333333333,
+   "p": 443.2727313318354
+  },
+  {
+   "nama": "Tiga kanal Float32",
+   "fmt": "fp32",
+   "kernel": "pengganti",
+   "t": 834.51,
+   "e": 378.31333333333333,
+   "p": 453.3358897237101
+  },
+  {
+   "nama": "Tiga kanal 16x8",
+   "fmt": "16x8",
+   "kernel": "pengganti",
+   "t": 2435.01,
+   "e": 1074.3266666666666,
+   "p": 441.20010458547046
+  },
+  {
+   "nama": "Tiga kanal INT8",
+   "fmt": "int8",
+   "kernel": "pengganti",
+   "t": 441.2033333333333,
+   "e": 196.18666666666667,
+   "p": 444.66270275987637
+  },
+  {
+   "nama": "Satu kanal standar Float32",
+   "fmt": "fp32",
+   "kernel": "pengganti",
+   "t": 291.34333333333336,
+   "e": 132.38,
+   "p": 454.37799617862083
+  },
+  {
+   "nama": "Tiga kanal standar Float32",
+   "fmt": "fp32",
+   "kernel": "pengganti",
+   "t": 2370.866666666667,
+   "e": 1084.7366666666667,
+   "p": 457.5274864325282
+  },
+  {
+   "nama": "Satu kanal Float32",
+   "fmt": "fp32",
+   "kernel": "referensi",
+   "t": 402.84,
+   "e": 177.98,
+   "p": 441.813126799722
+  },
+  {
+   "nama": "Satu kanal 16x8",
+   "fmt": "16x8",
+   "kernel": "referensi",
+   "t": 1095.272,
+   "e": 487.874,
+   "p": 445.4363847519155
+  },
+  {
+   "nama": "Satu kanal INT8",
+   "fmt": "int8",
+   "kernel": "referensi",
+   "t": 767.072,
+   "e": 338.58,
+   "p": 441.3927245421551
+  },
+  {
+   "nama": "Tiga kanal Float32",
+   "fmt": "fp32",
+   "kernel": "referensi",
+   "t": 2304.88,
+   "e": 1011.22,
+   "p": 438.729998958731
+  },
+  {
+   "nama": "Tiga kanal 16x8",
+   "fmt": "16x8",
+   "kernel": "referensi",
+   "t": 4719.63,
+   "e": 2121.14,
+   "p": 449.4292984831438
+  },
+  {
+   "nama": "Tiga kanal INT8",
+   "fmt": "int8",
+   "kernel": "referensi",
+   "t": 2758.07,
+   "e": 1219.98,
+   "p": 442.3310503359233
+  }
+ ],
+ "daya_rerata_mw": 446.0689545657538,
+ "daya_sd_mw": 6.004276952712608,
+ "idle_mw": 302.06333333333333,
+ "aktif_mw": 455.945,
+ "loco": [
+  {
+   "nama": "Satu kanal Float32",
+   "kernel": "pengganti",
+   "fmt": "fp32",
+   "terukur": 76.17333333333333,
+   "E1": 75.22097979541468,
+   "E2": 75.81019870730323
+  },
+  {
+   "nama": "Satu kanal 16x8",
+   "kernel": "pengganti",
+   "fmt": "16x8",
+   "terukur": 244.43766666666667,
+   "E1": 247.97914061908222,
+   "E2": 247.32982650976086
+  },
+  {
+   "nama": "Satu kanal INT8",
+   "kernel": "pengganti",
+   "fmt": "int8",
+   "terukur": 92.65833333333333,
+   "E1": 93.28779602098686,
+   "E2": 92.55857499636983
+  },
+  {
+   "nama": "Tiga kanal Float32",
+   "kernel": "pengganti",
+   "fmt": "fp32",
+   "terukur": 378.31333333333333,
+   "E1": 371.78251634707755,
+   "E2": 374.4875294618904
+  },
+  {
+   "nama": "Tiga kanal 16x8",
+   "kernel": "pengganti",
+   "fmt": "16x8",
+   "terukur": 1074.3266666666666,
+   "E1": 1087.0943418564248,
+   "E2": 1083.59013867347
+  },
+  {
+   "nama": "Tiga kanal INT8",
+   "kernel": "pengganti",
+   "fmt": "int8",
+   "terukur": 196.18666666666667,
+   "E1": 196.85483603433036,
+   "E2": 195.15842728716711
+  },
+  {
+   "nama": "Satu kanal standar Float32",
+   "kernel": "pengganti",
+   "fmt": "fp32",
+   "terukur": 132.38,
+   "E1": 129.77300197506364,
+   "E2": 130.68000608830044
+  },
+  {
+   "nama": "Tiga kanal standar Float32",
+   "kernel": "pengganti",
+   "fmt": "fp32",
+   "terukur": 1084.7366666666667,
+   "E1": 1055.4802730108033,
+   "E2": 1061.942188655209
+  },
+  {
+   "nama": "Satu kanal Float32",
+   "kernel": "referensi",
+   "fmt": "fp32",
+   "terukur": 177.98,
+   "E1": 179.8262959385966,
+   "E2": 181.7033792865609
+  },
+  {
+   "nama": "Satu kanal 16x8",
+   "kernel": "referensi",
+   "fmt": "16x8",
+   "terukur": 487.874,
+   "E1": 488.620131082461,
+   "E2": 485.8542214349343
+  },
+  {
+   "nama": "Satu kanal INT8",
+   "kernel": "referensi",
+   "fmt": "int8",
+   "terukur": 338.58,
+   "E1": 342.4429285871744,
+   "E2": 340.1367242476249
+  },
+  {
+   "nama": "Tiga kanal Float32",
+   "kernel": "referensi",
+   "fmt": "fp32",
+   "terukur": 1011.22,
+   "E1": 1029.436597537939,
+   "E2": 1041.0510881988096
+  },
+  {
+   "nama": "Tiga kanal 16x8",
+   "kernel": "referensi",
+   "fmt": "16x8",
+   "terukur": 2121.14,
+   "E1": 2104.06045234772,
+   "E2": 2087.309817066104
+  },
+  {
+   "nama": "Tiga kanal INT8",
+   "kernel": "referensi",
+   "fmt": "int8",
+   "terukur": 1219.98,
+   "E1": 1231.0824324052587,
+   "E2": 1222.1267048277698
+  }
+ ],
+ "ringkasan": {
+  "E1": {
+   "MAPE": 1.2248618748164561,
+   "maks": 2.6970964064270606,
+   "median": 1.1646777935789845
+  },
+  "E2": {
+   "MAPE": 1.0883899636230259,
+   "maks": 2.950009710924382,
+   "median": 0.9367687800163037
+  }
+ }
+}

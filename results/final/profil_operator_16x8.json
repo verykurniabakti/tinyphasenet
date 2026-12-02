@@ -1,0 +1,870 @@
+{
+ "1ch": [
+  {
+   "layer": "separable_conv1d",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    3072,
+    1
+   ],
+   "keluar": [
+    768,
+    8
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 11520,
+   "fp32": {
+    "ref": 0.007875,
+    "default": 0.00375
+   },
+   "int8": {
+    "ref": 0.0137705,
+    "default": 0.006291
+   },
+   "q16x8": {
+    "ref": 0.036792,
+    "default": 0.036791
+   }
+  },
+  {
+   "layer": "separable_conv1d_1",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    768,
+    8
+   ],
+   "keluar": [
+    192,
+    16
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 35328,
+   "fp32": {
+    "ref": 0.003667,
+    "default": 0.0025205
+   },
+   "int8": {
+    "ref": 0.004542,
+    "default": 0.001792
+   },
+   "q16x8": {
+    "ref": 0.03625,
+    "default": 0.036416
+   }
+  },
+  {
+   "layer": "separable_conv1d_2",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    192,
+    16
+   ],
+   "keluar": [
+    48,
+    32
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 29952,
+   "fp32": {
+    "ref": 0.002041,
+    "default": 0.0015
+   },
+   "int8": {
+    "ref": 0.002334,
+    "default": 0.001084
+   },
+   "q16x8": {
+    "ref": 0.02375,
+    "default": 0.023708
+   }
+  },
+  {
+   "layer": "separable_conv1d_3",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    48,
+    32
+   ],
+   "keluar": [
+    12,
+    64
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 27264,
+   "fp32": {
+    "ref": 0.0017915000000000001,
+    "default": 0.001292
+   },
+   "int8": {
+    "ref": 0.001958,
+    "default": 0.000917
+   },
+   "q16x8": {
+    "ref": 0.015625,
+    "default": 0.015542
+   }
+  },
+  {
+   "layer": "separable_conv1d_4",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    12,
+    64
+   ],
+   "keluar": [
+    12,
+    64
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 54528,
+   "fp32": {
+    "ref": 0.0033955,
+    "default": 0.002541
+   },
+   "int8": {
+    "ref": 0.002625,
+    "default": 0.001042
+   },
+   "q16x8": {
+    "ref": 0.018958,
+    "default": 0.019375
+   }
+  },
+  {
+   "layer": "conv1d_transpose",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    12,
+    64
+   ],
+   "keluar": [
+    48,
+    32
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 172032,
+   "fp32": {
+    "ref": 0.006375,
+    "default": 0.007541
+   },
+   "int8": {
+    "ref": 0.0055,
+    "default": 0.00525
+   },
+   "q16x8": {
+    "ref": 0.0757295,
+    "default": 0.076083
+   }
+  },
+  {
+   "layer": "separable_conv1d_5",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    48,
+    64
+   ],
+   "keluar": [
+    48,
+    32
+   ],
+   "stride": 1,
+   "kernel": 3,
+   "mac": 107520,
+   "fp32": {
+    "ref": 0.004917,
+    "default": 0.003125
+   },
+   "int8": {
+    "ref": 0.004167,
+    "default": 0.001542
+   },
+   "q16x8": {
+    "ref": 0.045333,
+    "default": 0.046959
+   }
+  },
+  {
+   "layer": "conv1d_transpose_1",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    48,
+    32
+   ],
+   "keluar": [
+    192,
+    16
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 172032,
+   "fp32": {
+    "ref": 0.006625,
+    "default": 0.007375
+   },
+   "int8": {
+    "ref": 0.0089375,
+    "default": 0.010021
+   },
+   "q16x8": {
+    "ref": 0.090833,
+    "default": 0.090916
+   }
+  },
+  {
+   "layer": "separable_conv1d_6",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    192,
+    32
+   ],
+   "keluar": [
+    192,
+    16
+   ],
+   "stride": 1,
+   "kernel": 3,
+   "mac": 116736,
+   "fp32": {
+    "ref": 0.006083,
+    "default": 0.003875
+   },
+   "int8": {
+    "ref": 0.007,
+    "default": 0.002625
+   },
+   "q16x8": {
+    "ref": 0.09156249999999999,
+    "default": 0.0912505
+   }
+  },
+  {
+   "layer": "conv1d_transpose_2",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    192,
+    16
+   ],
+   "keluar": [
+    768,
+    8
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 172032,
+   "fp32": {
+    "ref": 0.012479500000000001,
+    "default": 0.009625
+   },
+   "int8": {
+    "ref": 0.016666,
+    "default": 0.016625
+   },
+   "q16x8": {
+    "ref": 0.12172949999999999,
+    "default": 0.124479
+   }
+  },
+  {
+   "layer": "separable_conv1d_7",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    768,
+    16
+   ],
+   "keluar": [
+    768,
+    8
+   ],
+   "stride": 1,
+   "kernel": 3,
+   "mac": 135168,
+   "fp32": {
+    "ref": 0.0134795,
+    "default": 0.0071455
+   },
+   "int8": {
+    "ref": 0.0117295,
+    "default": 0.006042
+   },
+   "q16x8": {
+    "ref": 0.167208,
+    "default": 0.16414600000000001
+   }
+  },
+  {
+   "layer": "conv1d_transpose_3",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    768,
+    8
+   ],
+   "keluar": [
+    3072,
+    8
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 344064,
+   "fp32": {
+    "ref": 0.03825,
+    "default": 0.025709
+   },
+   "int8": {
+    "ref": 0.069541,
+    "default": 0.0649585
+   },
+   "q16x8": {
+    "ref": 0.291791,
+    "default": 0.29210400000000003
+   }
+  },
+  {
+   "layer": "prob_output",
+   "tipe": "Conv1D",
+   "masuk": [
+    3072,
+    8
+   ],
+   "keluar": [
+    3072,
+    3
+   ],
+   "stride": 1,
+   "kernel": 1,
+   "mac": 73728,
+   "fp32": {
+    "ref": 0.035520499999999997,
+    "default": 0.033333
+   },
+   "int8": {
+    "ref": 0.075083,
+    "default": 0.0648335
+   },
+   "q16x8": {
+    "ref": 0.1017295,
+    "default": 0.103875
+   }
+  }
+ ],
+ "3ch": [
+  {
+   "layer": "input_conv",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    3072,
+    3
+   ],
+   "keluar": [
+    3072,
+    8
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 138240,
+   "fp32": {
+    "ref": 0.0556665,
+    "default": 0.015583
+   },
+   "int8": {
+    "ref": 0.1019165,
+    "default": 0.033833
+   },
+   "q16x8": {
+    "ref": 0.22197899999999998,
+    "default": 0.2187495
+   }
+  },
+  {
+   "layer": "down_conv1_1",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    3072,
+    8
+   ],
+   "keluar": [
+    3072,
+    8
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 368640,
+   "fp32": {
+    "ref": 0.0413125,
+    "default": 0.023375
+   },
+   "int8": {
+    "ref": 0.047042,
+    "default": 0.024458
+   },
+   "q16x8": {
+    "ref": 0.411625,
+    "default": 0.414167
+   }
+  },
+  {
+   "layer": "down_conv3_1",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    3072,
+    8
+   ],
+   "keluar": [
+    768,
+    8
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 92160,
+   "fp32": {
+    "ref": 0.011417,
+    "default": 0.0077295
+   },
+   "int8": {
+    "ref": 0.012,
+    "default": 0.006458
+   },
+   "q16x8": {
+    "ref": 0.10268749999999999,
+    "default": 0.102541
+   }
+  },
+  {
+   "layer": "down_conv1_2",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    768,
+    8
+   ],
+   "keluar": [
+    768,
+    16
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 141312,
+   "fp32": {
+    "ref": 0.011208,
+    "default": 0.0072085
+   },
+   "int8": {
+    "ref": 0.015917,
+    "default": 0.005667
+   },
+   "q16x8": {
+    "ref": 0.14435399999999998,
+    "default": 0.145709
+   }
+  },
+  {
+   "layer": "down_conv3_2",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    768,
+    16
+   ],
+   "keluar": [
+    192,
+    16
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 70656,
+   "fp32": {
+    "ref": 0.006042,
+    "default": 0.004917
+   },
+   "int8": {
+    "ref": 0.005042,
+    "default": 0.002375
+   },
+   "q16x8": {
+    "ref": 0.062083,
+    "default": 0.062958
+   }
+  },
+  {
+   "layer": "down_conv1_3",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    192,
+    16
+   ],
+   "keluar": [
+    192,
+    32
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 119808,
+   "fp32": {
+    "ref": 0.005833,
+    "default": 0.004416
+   },
+   "int8": {
+    "ref": 0.007458,
+    "default": 0.002833
+   },
+   "q16x8": {
+    "ref": 0.093,
+    "default": 0.092958
+   }
+  },
+  {
+   "layer": "down_conv3_3",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    192,
+    32
+   ],
+   "keluar": [
+    48,
+    32
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 59904,
+   "fp32": {
+    "ref": 0.003458,
+    "default": 0.002584
+   },
+   "int8": {
+    "ref": 0.003584,
+    "default": 0.0015
+   },
+   "q16x8": {
+    "ref": 0.039333,
+    "default": 0.0392915
+   }
+  },
+  {
+   "layer": "down_conv1_4",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    48,
+    32
+   ],
+   "keluar": [
+    48,
+    64
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 109056,
+   "fp32": {
+    "ref": 0.0058955,
+    "default": 0.0085205
+   },
+   "int8": {
+    "ref": 0.004916,
+    "default": 0.002
+   },
+   "q16x8": {
+    "ref": 0.059666,
+    "default": 0.0597705
+   }
+  },
+  {
+   "layer": "down_conv3_4",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    48,
+    64
+   ],
+   "keluar": [
+    12,
+    64
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 54528,
+   "fp32": {
+    "ref": 0.002875,
+    "default": 0.002083
+   },
+   "int8": {
+    "ref": 0.002458,
+    "default": 0.001
+   },
+   "q16x8": {
+    "ref": 0.019,
+    "default": 0.019
+   }
+  },
+  {
+   "layer": "down_conv1_5",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    12,
+    64
+   ],
+   "keluar": [
+    12,
+    128
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 103680,
+   "fp32": {
+    "ref": 0.004292,
+    "default": 0.003
+   },
+   "int8": {
+    "ref": 0.004125,
+    "default": 0.001375
+   },
+   "q16x8": {
+    "ref": 0.030041,
+    "default": 0.03
+   }
+  },
+  {
+   "layer": "up_conv0_4",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    12,
+    128
+   ],
+   "keluar": [
+    48,
+    64
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 688128,
+   "fp32": {
+    "ref": 0.021958,
+    "default": 0.0306665
+   },
+   "int8": {
+    "ref": 0.008541,
+    "default": 0.008625
+   },
+   "q16x8": {
+    "ref": 0.23839549999999998,
+    "default": 0.238417
+   }
+  },
+  {
+   "layer": "up_conv1_4",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    48,
+    128
+   ],
+   "keluar": [
+    48,
+    64
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 436224,
+   "fp32": {
+    "ref": 0.016083,
+    "default": 0.011625
+   },
+   "int8": {
+    "ref": 0.012292,
+    "default": 0.004667
+   },
+   "q16x8": {
+    "ref": 0.127542,
+    "default": 0.1298125
+   }
+  },
+  {
+   "layer": "up_conv0_3",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    48,
+    64
+   ],
+   "keluar": [
+    192,
+    32
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 688128,
+   "fp32": {
+    "ref": 0.019833,
+    "default": 0.0297705
+   },
+   "int8": {
+    "ref": 0.007167,
+    "default": 0.007291
+   },
+   "q16x8": {
+    "ref": 0.2968955,
+    "default": 0.299958
+   }
+  },
+  {
+   "layer": "up_conv1_3",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    192,
+    64
+   ],
+   "keluar": [
+    192,
+    32
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 479232,
+   "fp32": {
+    "ref": 0.020583,
+    "default": 0.016333
+   },
+   "int8": {
+    "ref": 0.018041,
+    "default": 0.006917
+   },
+   "q16x8": {
+    "ref": 0.208458,
+    "default": 0.208417
+   }
+  },
+  {
+   "layer": "up_conv0_2",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    192,
+    32
+   ],
+   "keluar": [
+    768,
+    16
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 688128,
+   "fp32": {
+    "ref": 0.024708,
+    "default": 0.028417
+   },
+   "int8": {
+    "ref": 0.011375,
+    "default": 0.010354499999999999
+   },
+   "q16x8": {
+    "ref": 0.3455,
+    "default": 0.3455625
+   }
+  },
+  {
+   "layer": "up_conv1_2",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    768,
+    32
+   ],
+   "keluar": [
+    768,
+    16
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 565248,
+   "fp32": {
+    "ref": 0.041125,
+    "default": 0.0234795
+   },
+   "int8": {
+    "ref": 0.032458,
+    "default": 0.012583
+   },
+   "q16x8": {
+    "ref": 0.42075,
+    "default": 0.4210835
+   }
+  },
+  {
+   "layer": "up_conv0_1",
+   "tipe": "Conv1DTranspose",
+   "masuk": [
+    768,
+    16
+   ],
+   "keluar": [
+    3072,
+    8
+   ],
+   "stride": 4,
+   "kernel": 7,
+   "mac": 688128,
+   "fp32": {
+    "ref": 0.047875,
+    "default": 0.038646
+   },
+   "int8": {
+    "ref": 0.029209,
+    "default": 0.02925
+   },
+   "q16x8": {
+    "ref": 0.4618955,
+    "default": 0.447333
+   }
+  },
+  {
+   "layer": "up_conv1_1",
+   "tipe": "SeparableConv1D",
+   "masuk": [
+    3072,
+    16
+   ],
+   "keluar": [
+    3072,
+    8
+   ],
+   "stride": 1,
+   "kernel": 7,
+   "mac": 737280,
+   "fp32": {
+    "ref": 0.060375,
+    "default": 0.037666
+   },
+   "int8": {
+    "ref": 0.054042,
+    "default": 0.031417
+   },
+   "q16x8": {
+    "ref": 0.747396,
+    "default": 0.7469585000000001
+   }
+  },
+  {
+   "layer": "prob_output",
+   "tipe": "Conv1D",
+   "masuk": [
+    3072,
+    8
+   ],
+   "keluar": [
+    3072,
+    3
+   ],
+   "stride": 1,
+   "kernel": 1,
+   "mac": 73728,
+   "fp32": {
+    "ref": 0.0343545,
+    "default": 0.0336455
+   },
+   "int8": {
+    "ref": 0.071917,
+    "default": 0.062083
+   },
+   "q16x8": {
+    "ref": 0.10010450000000001,
+    "default": 0.0995625
+   }
+  }
+ ]
+}

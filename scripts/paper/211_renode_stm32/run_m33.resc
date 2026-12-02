@@ -1,0 +1,10 @@
+using sysbus
+mach create
+machine LoadPlatformDescription $platform
+sysbus LoadELF $elf
+cpu VectorTableOffset 0x08000000
+emulation SetGlobalQuantum "0.000001"
+emulation RunFor "5"
+cpu PerformanceInMips
+cpu ExecutedInstructions
+quit

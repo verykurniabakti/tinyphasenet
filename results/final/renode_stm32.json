@@ -1,0 +1,121 @@
+{
+ "platform": "Renode 1.17.0, soft-float",
+ "catatan": "instruksi, bukan siklus; batas bawah siklus",
+ "hasil": {
+  "STM32F103": {
+   "fp32": {
+    "instruksi": {
+     "10": 223894,
+     "30": 638004
+    },
+    "instruksi_per_mac": 80.880859375
+   },
+   "16x8": {
+    "instruksi": {
+     "10": 14386,
+     "30": 40066
+    },
+    "instruksi_per_mac": 5.015625
+   },
+   "int8": {
+    "instruksi": {
+     "10": 14643,
+     "30": 40323
+    },
+    "instruksi_per_mac": 5.015625
+   }
+  },
+  "RP2040 (pendekatan Cortex-M0)": {
+   "fp32": {
+    "instruksi": {
+     "10": 499864,
+     "30": 1413742
+    },
+    "instruksi_per_mac": 178.491796875
+   },
+   "16x8": {
+    "instruksi": {
+     "10": 27714,
+     "30": 79014
+    },
+    "instruksi_per_mac": 10.01953125
+   },
+   "int8": {
+    "instruksi": {
+     "10": 20277,
+     "30": 56197
+    },
+    "instruksi_per_mac": 7.015625
+   }
+  },
+  "Teensy 4.1 (pendekatan i.MX RT1064)": {
+   "fp32": {
+    "instruksi": {
+     "10": 14907,
+     "30": 40587
+    },
+    "instruksi_per_mac": 5.015625
+   },
+   "16x8": {
+    "instruksi": {
+     "10": 14392,
+     "30": 40072
+    },
+    "instruksi_per_mac": 5.015625
+   },
+   "int8": {
+    "instruksi": {
+     "10": 14649,
+     "30": 40329
+    },
+    "instruksi_per_mac": 5.015625
+   }
+  },
+  "RP2350 (pendekatan Cortex-M33)": {
+   "fp32": {
+    "instruksi": {
+     "10": 14907,
+     "30": 40587
+    },
+    "instruksi_per_mac": 5.015625
+   },
+   "16x8": {
+    "instruksi": {
+     "10": 14392,
+     "30": 40072
+    },
+    "instruksi_per_mac": 5.015625
+   },
+   "int8": {
+    "instruksi": {
+     "10": 14649,
+     "30": 40329
+    },
+    "instruksi_per_mac": 5.015625
+   }
+  },
+  "RP2350 Hazard3 (pendekatan RV32IMAC)": {
+   "fp32": {
+    "instruksi": {
+     "10": 488195,
+     "30": 1382475
+    },
+    "instruksi_per_mac": 174.6640625
+   },
+   "16x8": {
+    "instruksi": {
+     "10": 19767,
+     "30": 55687
+    },
+    "instruksi_per_mac": 7.015625
+   },
+   "int8": {
+    "instruksi": {
+     "10": 20024,
+     "30": 55944
+    },
+    "instruksi_per_mac": 7.015625
+   }
+  }
+ }
+}
